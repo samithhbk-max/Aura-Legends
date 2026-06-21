@@ -1,0 +1,162 @@
+[
+    {
+        "name": "Monkey D. Luffy",
+        "type": "Pirate",
+        "rank": "Yonko",
+        "aura": 100,
+        "attack": 15000,
+        "defense": 12000,
+        "chance": 1,
+        "image": "luffy.png"
+    },
+    {
+        "name": "Roronoa Zoro",
+        "type": "Pirate",
+        "rank": "Emperor Commander",
+        "aura": 95,
+        "attack": 12000,
+        "defense": 10000,
+        "chance": 3,
+        "image": "zoro.png"
+    },
+    {
+        "name": "Sanji",
+        "type": "Pirate",
+        "rank": "Emperor Commander",
+        "aura": 92,
+        "attack": 11000,
+        "defense": 9500,
+        "chance": 3,
+        "image": "sanji.png"
+    },
+    {
+        "name": "Shanks",
+        "type": "Pirate",
+        "rank": "Yonko",
+        "aura": 100,
+        "attack": 16000,
+        "defense": 13000,
+        "chance": 1,
+        "image": "shanks.png"
+    },
+    {
+        "name": "Marshall D. Teach",
+        "type": "Pirate",
+        "rank": "Yonko",
+        "aura": 99,
+        "attack": 15500,
+        "defense": 11000,
+        "chance": 1,
+        "image": "teach.png"
+    },
+    {
+        "name": "Dracule Mihawk",
+        "type": "Pirate",
+        "rank": "Greatest Swordsman",
+        "aura": 98,
+        "attack": 14500,
+        "defense": 11000,
+        "chance": 2,
+        "image": "mihawk.png"
+    },
+    {
+        "name": "Trafalgar Law",
+        "type": "Pirate",
+        "rank": "Supernova",
+        "aura": 85,
+        "attack": 8500,
+        "defense": 7000,
+        "chance": 5,
+        "image": "law.png"
+    },
+    {
+        "name": "Eustass Kid",
+        "type": "Pirate",
+        "rank": "Supernova",
+        "aura": 82,
+        "attack": 8000,
+        "defense": 6800,
+        "chance": 5,
+        "image": "kid.png"
+    },
+    {
+        "name": "Monkey D. Garp",
+        "type": "Marine",
+        "rank": "Hero of the Marines",
+        "aura": 97,
+        "attack": 14000,
+        "defense": 12000,
+        "chance": 2,
+        "image": "garp.png"
+    },
+    {
+        "name": "Sengoku",
+        "type": "Marine",
+        "rank": "Fleet Admiral",
+        "aura": 94,
+        "attack": 12000,
+        "defense": 11500,
+        "chance": 3,
+        "image": "sengoku.png"
+    },
+    {
+        "name": "Akainu",
+        "type": "Marine",
+        "rank": "Fleet Admiral",
+        "aura": 96,
+        "attack": 13500,
+        "defense": 11000,
+        "chance": 2,
+        "image": "akainu.png"
+    },
+    {
+        "name": "Kizaru",
+        "type": "Marine",
+        "rank": "Admiral",
+        "aura": 90,
+        "attack": 10000,
+        "defense": 9000,
+        "chance": 4,
+        "image": "kizaru.png"
+    },
+    {
+        "name": "Aokiji",
+        "type": "Former Marine",
+        "rank": "Admiral",
+        "aura": 91,
+        "attack": 10200,
+        "defense": 9200,
+        "chance": 4,
+        "image": "aokiji.png"
+    },
+    {
+        "name": "Portgas D. Ace",
+        "type": "Pirate",
+        "rank": "Whitebeard Commander",
+        "aura": 88,
+        "attack": 9000,
+        "defense": 7800,
+        "chance": 5,
+        "image": "ace.png"
+    },
+    {
+        "name": "Edward Newgate",
+        "type": "Pirate",
+        "rank": "Legendary Yonko",
+        "aura": 100,
+        "attack": 17000,
+        "defense": 14000,
+        "chance": 1,
+        "image": "whitebeard.png"
+    },
+    {
+        "name": "Gol D. Roger",
+        "type": "Pirate",
+        "rank": "Pirate King",
+        "aura": 100,
+        "attack": 20000,
+        "defense": 15000,
+        "chance": 1,
+        "image": "roger.png"
+    }
+]

@@ -1,0 +1,101 @@
+{
+    "779705": {
+        "name": "Portgas D. Ace",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 13:46:11",
+        "aura": 88,
+        "attack": 9000,
+        "defense": 7800,
+        "rank": "Whitebeard Commander",
+        "type": "Pirate",
+        "image": "ace.png"
+    },
+    "267469": {
+        "name": "Edward Newgate",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 13:53:38",
+        "aura": 100,
+        "attack": 17000,
+        "defense": 14000,
+        "rank": "Legendary Yonko",
+        "type": "Pirate",
+        "image": "whitebeard.png"
+    },
+    "367915": {
+        "name": "Roronoa Zoro",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 13:57:52",
+        "aura": 95,
+        "attack": 12000,
+        "defense": 10000,
+        "rank": "Emperor Commander",
+        "type": "Pirate",
+        "image": "zoro.png"
+    },
+    "240965": {
+        "name": "Akainu",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 13:58:32",
+        "aura": 96,
+        "attack": 13500,
+        "defense": 11000,
+        "rank": "Fleet Admiral",
+        "type": "Marine",
+        "image": "akainu.png"
+    },
+    "980652": {
+        "name": "Gol D. Roger",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 14:19:08",
+        "aura": 100,
+        "attack": 20000,
+        "defense": 15000,
+        "rank": "Pirate King",
+        "type": "Pirate",
+        "image": "roger.png"
+    },
+    "774612": {
+        "name": "Monkey D. Luffy",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 14:31:57",
+        "aura": 100,
+        "attack": 15000,
+        "defense": 12000,
+        "rank": "Yonko",
+        "type": "Pirate",
+        "image": "luffy.png"
+    },
+    "682591": {
+        "name": "Eustass Kid",
+        "owner": "1499916707794387084",
+        "obtained": "2026-06-21 14:33:27",
+        "aura": 82,
+        "attack": 8000,
+        "defense": 6800,
+        "rank": "Supernova",
+        "type": "Pirate",
+        "image": "kid.png"
+    },
+    "331219": {
+        "name": "Eustass Kid",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 14:36:47",
+        "aura": 82,
+        "attack": 8000,
+        "defense": 6800,
+        "rank": "Supernova",
+        "type": "Pirate",
+        "image": "kid.png"
+    },
+    "576577": {
+        "name": "Gol D. Roger",
+        "owner": "334203178755162122",
+        "obtained": "2026-06-21 15:18:48",
+        "aura": 100,
+        "attack": 20000,
+        "defense": 15000,
+        "rank": "Pirate King",
+        "type": "Pirate",
+        "image": "roger.png"
+    }
+}
